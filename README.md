@@ -1,39 +1,130 @@
-**Welcome to your Base44 project** 
+# 🚀 Razak Portfolio
 
-**About**
+A modern and responsive **personal portfolio website** built using **React + Vite + Tailwind CSS**.
+This project showcases my skills, projects, experience, and achievements in a clean and interactive UI.
 
-View and Edit  your app on [Base44.com](http://Base44.com) 
+---
 
-This project contains everything you need to run your app locally.
+## 🌐 Live Demo
 
-**Edit the code in your local development environment**
+🔗 Coming Soon...
 
-Any change pushed to the repo will also be reflected in the Base44 Builder.
+---
 
-**Prerequisites:** 
+## 📌 Features
 
-1. Clone the repository using the project's Git URL 
-2. Navigate to the project directory
-3. Install dependencies: `npm install`
-4. Create an `.env.local` file and set the right environment variables
+* ⚡ Fast performance using Vite
+* 🎨 Modern UI with Tailwind CSS
+* 📱 Fully responsive design
+* 🧩 Modular component-based structure
+* 🚀 Smooth scrolling & sections
+* 📊 Sections included:
+
+  * Hero Section
+  * About Me
+  * Skills
+  * Projects
+  * Experience
+  * Education
+  * Certifications
+  * Contact
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend:** React.js
+* **Build Tool:** Vite
+* **Styling:** Tailwind CSS
+* **Language:** JavaScript (ES6+)
+
+---
+
+## 📂 Project Structure
 
 ```
-VITE_BASE44_APP_ID=your_app_id
-VITE_BASE44_APP_BASE_URL=your_backend_url
-
-e.g.
-VITE_BASE44_APP_ID=cbef744a8545c389ef439ea6
-VITE_BASE44_APP_BASE_URL=https://my-to-do-list-81bfaad7.base44.app
+src/
+ ├── components/
+ │   ├── portfolio/
+ │   └── ui/
+ ├── pages/
+ ├── hooks/
+ ├── lib/
+ ├── utils/
+ ├── App.jsx
+ ├── main.jsx
 ```
 
-Run the app: `npm run dev`
+---
 
-**Publish your changes**
+## ⚙️ Installation & Setup
 
-Open [Base44.com](http://Base44.com) and click on Publish.
+Clone the repository:
 
-**Docs & Support**
+```bash
+git clone https://github.com/AbdulRazak5764/Razak-Portfolio-New.git
+```
 
-Documentation: [https://docs.base44.com/Integrations/Using-GitHub](https://docs.base44.com/Integrations/Using-GitHub)
+Go to project directory:
 
-Support: [https://app.base44.com/support](https://app.base44.com/support)
+```bash
+cd Razak-Portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+Open in browser:
+
+```
+http://localhost:5173/
+```
+
+---
+
+## 📸 Screenshots
+
+*Add your portfolio screenshots here*
+
+---
+
+## 📈 Future Improvements
+
+* 🌍 Deploy on Vercel / Netlify
+* ✨ Add animations (Framer Motion / GSAP)
+* 📬 Contact form backend integration
+* 🧠 SEO optimization
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to fork this repo and submit a pull request.
+
+---
+
+## 📧 Contact
+
+* GitHub: https://github.com/AbdulRazak5764
+* LinkedIn: (Add your LinkedIn link)
+
+---
+
+## ⭐ Show your support
+
+If you like this project, give it a ⭐ on GitHub!
+
+---
+
+## 📝 License
+
+This project is open-source and available under the MIT License.
